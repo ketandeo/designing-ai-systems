@@ -1,0 +1,4 @@
+anthropic>=0.40
+python-dotenv>=1.0
+# add a search/fetch tool of your choice, e.g. the Anthropic web_search tool,
+# or requests>=2.31 + a search API client.
